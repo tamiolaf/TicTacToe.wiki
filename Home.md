@@ -13,10 +13,7 @@ int main() {
 	char* line2[13] = { "|", " ", ".", " ", "|", " ", ".", " ", "|", " ", ".", " ", "|" };
 	char* line3[13] = { "|", " ", ".", " ", "|", " ", ".", " ", "|", " ", ".", " ", "|" };
 
-	hash_map < string, int > books;
-	books["Harrs"] = 1234;
-	
-	cout << books["Harrs"];
+
 	//Game start
 	cout << "Welcome to the two player tic-tac-toe game!" << endl;
 	Sleep(1500);
